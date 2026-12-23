@@ -1,0 +1,1 @@
+export default function Settings() { return <><p className="eyebrow">Preferences</p><h1>Settings</h1><div className="settings-panel"><label><span>High quality audio</span><input type="checkbox" defaultChecked /></label><label><span>Notifications</span><input type="checkbox" defaultChecked /></label></div></> }

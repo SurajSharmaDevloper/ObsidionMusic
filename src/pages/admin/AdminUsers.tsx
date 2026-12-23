@@ -1,0 +1,1 @@
+export default function AdminUsers() { return <><p className="eyebrow">Administration</p><h1>Users</h1><div className="admin-table">{['Alex Rivera','Jamie Chen','Morgan Lee'].map(name=><div key={name}><strong>{name}</strong><span>Active</span></div>)}</div></> }

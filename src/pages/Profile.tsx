@@ -1,0 +1,1 @@
+export default function Profile() { return <><p className="eyebrow">Account</p><h1>Profile</h1><div className="profile-panel"><span className="avatar large">AR</span><div><h2>Alex Rivera</h2><p>alex@example.com</p></div></div></> }
